@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      *,
+      *::before,
+      *::after {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      body {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        height: 100vh;
+
+        background-image: url("./img/image.png");
+        background-size: cover;
+        background-repeat: no-repeat;
+        position: relative;
+
+        font-family: sans-serif;
+      }
+      /* Chrome, Edge, Safari */
+      ::-webkit-scrollbar {
+        display: none;
+      }
+
+      * {
+        scrollbar-width: none;
+      }
+
+      * {
+        -ms-overflow-style: none;
+      }
+      .card {
+        padding: 20px;
+        background: #c8c7c7bb;
+        border-radius: 18px;
+
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+      }
+
+      form {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+
+        gap: 10px;
+      }
+      .input:focus {
+        outline: none;
+      }
+      .input {
+        padding: 5px;
+
+        width: 300px;
+        height: 50px;
+
+        font-size: 20px;
+        border-radius: 10px;
+        border: none;
+        box-shadow: 0px 0px 1px #000;
+      }
+      input::placeholder {
+        opacity: 0.4;
+      }
+      .btn {
+        width: 150px;
+        height: 50px;
+
+        font-size: 20px;
+
+        background: none;
+        border-radius: 10px;
+        border: none;
+        box-shadow: 0px 0px 1px #000;
+
+        background: #fff;
+      }
+      .btn:active {
+        opacity: 0.6;
+      }
+      .btn:focus {
+        outline: none;
+      }
+      p {
+        position: absolute;
+
+        bottom: 10px;
+        right: 10px;
+        background: #fff;
+
+        font-size: 20px;
+        width: 400px;
+        padding: 15px;
+        border-radius: 10px;
+
+        animation: up 0.6s forwards;
+      }
+      @keyframes up {
+        from {
+          transform: translateY(200px);
+        }
+
+        to {
+          transform: translateY(0px);
+        }
+      }
+      #red {
+        background: red;
+        color: #fff;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="card">
+      <form action="">
+        <input class="input" id="ism" placeholder="Ism" type="text" />
+        <input class="input" id="fl" placeholder="Familya" type="text" />
+      </form>
+      <button class="btn">Kirish</button>
+    </div>
+    <div class="content"></div>
+    <!-- JS -->
+    <script src="./app.js"></script>
+  </body>
+</html>
